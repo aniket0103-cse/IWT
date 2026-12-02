@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Aniket News Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: lightgray;
+        }
+        header {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 2vh;
+        }
+        nav {
+            background-color: black;
+            padding: 15px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 1rem;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 2%;
+            gap: 20px;
+        }
+        .news {
+            background-color: white;
+            padding: 15px;
+            width: 45%;
+        }
+        .news h2 {
+            color: darkblue;
+        }
+        .news p {
+            font-size: 1rem;
+        }
+        footer {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 2vh;
+        }
+        @media (max-width: 768px) {
+            .news {
+                width: 100%;
+            }
+            nav a {
+                margin: 8px;
+            }
+        }
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 6vw;
+            }
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+            .news {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Aniket News Portal</h1>
+        <p>Daily News Updates</p>
+    </header>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Sports</a>
+        <a href="#">Technology</a>
+        <a href="#">Education</a>
+    </nav>
+
+    <div class="container">
+        <div class="news">
+            <h2>Technology News</h2>
+            <p>Technology is growing rapidly.</p>
+        </div>
+        <div class="news">
+            <h2>Sports News</h2>
+            <p>India lifts win 2027 WORLD CUP</p>
+        </div>
+        <div class="news">
+            <h2>Education News</h2>
+            <p>Schools needs to leave their traditional learning methoeds.</p>
+        </div>
+        <div class="news">
+            <h2>National News</h2>
+            <p>India is growing.</p>
+        </div>
+    </div>
+</body>
+</html>
